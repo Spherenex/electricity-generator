@@ -1,0 +1,104 @@
+/* Google Font for a modern look */
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;700;900&display=swap');
+
+/* Basic setup with a gradient background */
+body {
+  background: linear-gradient(135deg, #1a1a2e, #16213e, #0f3460);
+  font-family: 'Roboto', sans-serif;
+  margin: 0;
+  color: #e0e0e0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+/* Glass effect container for the whole dashboard */
+.dashboard-container {
+  background-color: rgba(22, 33, 62, 0.6); /* Semi-transparent background */
+  border-radius: 20px;
+  padding: 35px;
+  max-width: 1200px;
+  width: 100%;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.5);
+  backdrop-filter: blur(10px); /* The "glass" effect */
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+h1 {
+  text-align: center;
+  font-weight: 900;
+  font-size: 2.8rem;
+  margin-bottom: 40px;
+  color: #e94560;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  text-shadow: 0 0 15px rgba(233, 69, 96, 0.7);
+}
+
+/* Grid for the data cards */
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 30px;
+  margin-bottom: 40px;
+}
+
+/* Individual card styling */
+.data-card {
+  background: rgba(15, 52, 96, 0.5);
+  border-radius: 15px;
+  padding: 30px;
+  text-align: center;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.4);
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.data-card:hover {
+  transform: translateY(-12px) scale(1.03);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.6);
+}
+
+.data-card h2 {
+  color: #e94560;
+  margin-bottom: 15px;
+  font-weight: 700;
+  font-size: 1.5rem;
+}
+
+.data-card p {
+  font-size: 3.2rem;
+  font-weight: 900;
+  color: #16c79a;
+  margin: 0;
+  text-shadow: 0 0 10px rgba(22, 199, 154, 0.6);
+}
+
+/* Chart container styling */
+.chart-container {
+  background: rgba(15, 52, 96, 0.4);
+  padding: 30px 25px;
+  border-radius: 20px;
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.5);
+  height: 450px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .card-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 520px) {
+  .card-grid {
+    grid-template-columns: 1fr;
+  }
+  .dashboard-container {
+    padding: 25px;
+  }
+}
